@@ -1,0 +1,17 @@
+# Modelos treinados — artefatos de build, não código-fonte.
+# Regenerados ao rodar o notebook (veja README).
+modelos/*.pkl
+
+# Ambiente
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / SO
+.vscode/
+.DS_Store
+Thumbs.db
